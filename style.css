@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+.ball-in {
+    background-color: chocolate;
+    height: 60px;
+    width: 120px;
+    border-radius: 50px;
+}
+
+.ball {
+    background-color: pink;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.complete {
+    transform: translateX(60px);
+}
+
+.color {
+    background-color: black;
+    transition: 0.6s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
